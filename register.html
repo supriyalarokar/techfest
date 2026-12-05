@@ -1,1 +1,46 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration page</title>
+</head>
+<body>
+   <header>
+        <h1>TechFest 2026</h1>
+        <a href="index.html">Home</a>|
+        <a href="events.html">Events</a>|
+        <a href="register.html">Register</a>
+    </header>
+    <hr> 
+    <form>
+        <label for="name">Name:</label>
+        <input id="name" placeholder="Enter your full name" type="text"><br><br>
+        <label for="email">Email:</label>
+        <input id="email" placeholder="Enter your email" type="email"><br><br>
+        <label for="role">Role:</label><br>
+        <input type="radio" name="role" id="role">
+        <label for="role">Student</label><br>
+        <input type="radio" name="role" id="role">
+        <label for="role">Teacher</label><br>
+        <input type="radio" name="role" id="role">
+        <label for="role">Professional</label><br><br>
+        <label for="event">Event:</label>
+        <select id="event">
+            <option value="coding">Coding Competition</option>
+            <option value="robotics">Robotics Challenge</option>
+            <option value="hackathon">Hackathon</option>
+            <option value="workshop">Workshop</option>
+        </select><br><br>
+        <label for="comments">Comments:</label><br>
+        <textarea rows="5" cols="50" id="comments" placeholder="Enter your comments here"></textarea><br><br
+>
+        <button type="submit">Submit</button>
+    </form>
+    <hr>
+    <footer>
+        <p>&copy; 2026 TechFest| <a href="mailto:">Email Us</a></p>
+        <p>created by Supriya Larokar </p>
+    </footer>
+</body>
+</html>
